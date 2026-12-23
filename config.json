@@ -17,7 +17,7 @@
       "title": "بنر شماره ۱: تخفیف ویژه اشتراک",
       "image_url": "https://raw.githubusercontent.com/sourceandroidir/apn/refs/heads/main/baner1.png",
       "target_url": "https://t.me/AppFilmBaran",
-      "is_active": false
+      "is_active": true
     },
     {
       "id": 2,
