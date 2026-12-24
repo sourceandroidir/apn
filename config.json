@@ -1,10 +1,10 @@
 { 
   "app_update": {
     "is_force_update": false, 
-    "latest_version_code": 71,
-    "latest_version_name": "3.2.7",
+    "latest_version_code": 75,
+    "latest_version_name": "3.3.0",
 "update_message": "🌧️ نسخه 3.2.7 منتشر شد!\n\n📡  دانلود نسخه جدید از کانال تلگرام AppFilmBaran",  
-    "download_url": "https://github.com/AppBaran/BaranVpn/releases/download/v.3.2.7/Baran.vpn.v.3.2.7.All.device.apk"
+    "download_url": "https://appbaran.github.io/BaranVpn/"
   },   
   "mirror_channels": [
   { "id": "appfilmbaran", "title": "فیلم باران" },
