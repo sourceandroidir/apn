@@ -1,6 +1,6 @@
 { 
   "app_update": {
-    "is_force_update": false, 
+    "is_force_update": true, 
     "latest_version_code": 75,
     "latest_version_name": "3.3.0",
 "update_message": "🌧️ نسخه 3.2.7 منتشر شد!\n\n📡  دانلود نسخه جدید از کانال تلگرام AppFilmBaran",  
